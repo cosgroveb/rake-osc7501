@@ -8,7 +8,7 @@ gemspec
 rspec_minor = ENV.fetch('RSPEC_MINOR', '3.13')
 gem 'bundler-audit'
 gem 'rake'
-gem 'rbs', '4.2.0', require: false
+gem 'rbs', '4.3.0', require: false
 gem 'rbs-inline', '0.14.0', require: false
 gem 'rdoc'
 gem 'rspec', ENV.fetch('RSPEC_VERSION', "~> #{rspec_minor}.0")
